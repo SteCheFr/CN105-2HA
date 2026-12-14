@@ -144,6 +144,13 @@ It is based on **Echavet** software, and **ESP32 C3 Super Mini** controller.
 * SEZ-KD25VAQ
 * SEZ-M50DAL
 
+
+Fonctionne également avec ces modèles (retour d'utilisateurs) mais la vitesse de transmission doit être adaptée :
+
+* PEA-RP125EA 
+* MSZ-FA25VA  
+* MSZ-GC22VA
+
 ---
 
 ## ⚠️ Special Cases
