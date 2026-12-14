@@ -145,7 +145,8 @@ It is based on **Echavet** software, and **ESP32 C3 Super Mini** controller.
 * SEZ-M50DAL
 
 
-Fonctionne également avec ces modèles (retour d'utilisateurs) mais la vitesse de transmission doit être adaptée :
+
+**Fonctionne également avec ces modèles (retour d'utilisateurs) mais la vitesse de transmission doit être adaptée : **
 
 * PEA-RP125EA 
 * MSZ-FA25VA  
