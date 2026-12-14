@@ -151,6 +151,7 @@ It is based on **Echavet** software, and **ESP32 C3 Super Mini** controller.
 * PEA-RP125EA 
 * MSZ-FA25VA  
 * MSZ-GC22VA
+* SEZ-KD71VA
 
 ---
 
