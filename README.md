@@ -146,7 +146,7 @@ It is based on **Echavet** software, and **ESP32 C3 Super Mini** controller.
 
 <br>
 
-**Fonctionne également avec ces modèles (retours d'utilisateurs) mais la vitesse de transmission doit être adaptée :**
+**Fonctionne également avec ces modèles (retours d'utilisateurs) mais la vitesse de transmission doit être mise à 9600 bauds :**
 
 * PEA-RP125EA 
 * MSZ-FA25VA  
