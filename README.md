@@ -135,6 +135,10 @@ It is based on **Echavet** software, and **ESP32 C3 Super Mini** controller.
 * MSZ-SF35VE3
 * MSZ-SF50VE3
 
+### MSX Series
+
+* MXZ-2F42VF
+
 ### PEFY Series
 
 * PEFY-P32VMA-E2
