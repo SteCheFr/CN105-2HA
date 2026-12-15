@@ -158,17 +158,3 @@ It is based on **Echavet** software, and **ESP32 C3 Super Mini** controller.
 * SEZ-KD71VA
 
 ---
-
-## ⚠️ Special Cases
-
-### PEH-6EAK
-
-**Please contact me before ordering.**
-
-This is an older model that requires a slightly different configuration.
-
-### MSZ-A24NA
-
-**Please contact me before ordering for compatibility confirmation.**
-
----
