@@ -85,8 +85,10 @@ It is based on **Echavet** software, and **ESP32 C3 Super Mini** controller.
 * MSZ-EF09NA
 * MSZ-EF15NA
 * MSZ-EF35VEB
+* MSZ-EF35VE3W-E1
 * MSZ-EF42VE
 * MSZ-EF50VE
+
 
 ### MSZ-FH Series
 
